@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ruff_cache/
+.DS_Store
+
+# built from launcher/launcher.m (see README), not source
+EyeCursor.app/Contents/MacOS/run
+EyeCursor.app/Contents/_CodeSignature/
+
+# early experiments
+EyeProbe.app/
+airpods_probe.py

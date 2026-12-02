@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.eyecursor.app</string>
+    <key>CFBundleName</key><string>EyeCursor</string>
+    <key>CFBundleExecutable</key><string>run</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Eye Cursor uses the camera to track where you are looking.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>Eye Cursor reads AirPods motion to detect jaw clenches (click) and head tilts (pause / quit).</string>
+</dict>
+</plist>
